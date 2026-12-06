@@ -1,0 +1,23 @@
+# Operatsion tizim fayllari
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor vaqtinchalik va shaxsiy holat fayllari
+*.swp
+*.swo
+*.tmp
+.idea/shelf/
+.idea/workspace.xml
+.idea/httpRequests/
+.idea/queries/
+.idea/dataSources/
+.idea/dataSources.local.xml
+
+# Lokal vosita cache'lari
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+coverage/

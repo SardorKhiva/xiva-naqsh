@@ -1,0 +1,6 @@
+0000000000000000000000000000000000000000 fb493ff29531f260d025f0b1842f12ae989a116d sardorkhiva <leaderkhiva@gmail.com> 1796567353 +0500	commit (initial): first beta version
+fb493ff29531f260d025f0b1842f12ae989a116d fb493ff29531f260d025f0b1842f12ae989a116d sardorkhiva <leaderkhiva@gmail.com> 1796567376 +0500	checkout: moving from main to v2
+fb493ff29531f260d025f0b1842f12ae989a116d bc3f5c3e66323b54e346d854d69a8a3ad9fbb2d1 sardorkhiva <leaderkhiva@gmail.com> 1796570917 +0500	commit: gitignore added
+bc3f5c3e66323b54e346d854d69a8a3ad9fbb2d1 4e53ec34c1ebba896adb2896ad3d6564cab81bf1 sardorkhiva <leaderkhiva@gmail.com> 1796570951 +0500	commit: release
+4e53ec34c1ebba896adb2896ad3d6564cab81bf1 0000000000000000000000000000000000000000 sardorkhiva <leaderkhiva@gmail.com> 1796571001 +0500	Branch: renamed refs/heads/v2 to refs/heads/feature
+0000000000000000000000000000000000000000 4e53ec34c1ebba896adb2896ad3d6564cab81bf1 sardorkhiva <leaderkhiva@gmail.com> 1796571001 +0500	Branch: renamed refs/heads/v2 to refs/heads/feature
