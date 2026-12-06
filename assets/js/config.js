@@ -15,7 +15,7 @@ window.CONFIG = {
    * Boshqa joylar (manifest, SEO, yo'llar) NISBIY — alohida o'zgartirish shart emas.
    * Domen olinganda: shu qatorni `https://sizning-domeningiz.uz/` qiling (va
    * `.nojekyll`, `sitemap.xml`, `robots.txt`, `index.html` SEO qatorlarini ko'ring). */
-  siteUrl: 'https://sardorkhiva.github.io/xiva-naqshlari/',
+  siteUrl: 'https://sardorkhiva.github.io/xiva-naqsh/',
 
   /* TAHRIR: TELEFON RAQAMI — `tel:` uchun bo'shliqsiz, `+998` bilan. */
   phone: '+998912752880',
@@ -30,15 +30,17 @@ window.CONFIG = {
   instagram: 'khiva.naqshlari',
 
   /* TAHRIR: USTAXONA MANZILI (matn shakli). */
-  address: 'Xiva shahri, Sapayevlar koʻchasi',
+  address: 'Buyuk yoʼl 3, 220900, Xiva, Xorazm Viloyati, Oʻzbekiston',
 
   /* TAHRIR: XARITA NUQTASI — koordinata. Google Maps'da joyni bosib turing,
    * "joyni ulashish" orqali koordinatani nusxalang (kenglik, uzunlik tartibida). */
-  lat: 41.398710,
-  lng: 60.371150,
+  // 41.399243000549674, 60.37293404353609
+  lat: 41.399243000549674,
+  lng: 60.37293404353609,
+
 
   /* TAHRIR: ISH VAQTI (ixtiyoriy). Bo'sh qolsa, aloqa bo'limida ko'rsatilmaydi. */
-  workhours: 'Dushanba–Juma: 9:00–18:00',
+  workhours: 'Dushanba–Shanba: 9:00–18:00',
 
   /* TAHRIR: STATISTIKA (ixtiyoriy). Kerak bo'lmasa shu blokni izohga oling.
    * Cloudflare Web Analytics / GoatCounter / Google Analytics — pastdagi
