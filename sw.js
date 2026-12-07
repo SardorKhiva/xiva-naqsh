@@ -1,6 +1,6 @@
 'use strict';
 
-const CACHE_VERSION = 'xiva-v1.1';
+const CACHE_VERSION = 'xiva-v1.2.2';
 const SHELL_CACHE = CACHE_VERSION + '-shell';
 const DATA_CACHE = 'xiva-data';
 const IMAGE_CACHE = 'xiva-images';

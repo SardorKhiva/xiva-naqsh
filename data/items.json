@@ -1,4 +1,13 @@
 {
+    "display": {
+        "title": false,
+        "size": false,
+        "wood": false,
+        "year": false,
+        "price": false,
+        "badges": false,
+        "imageCount": false
+    },
     "items": [
         {
             "id": "ish-0001",

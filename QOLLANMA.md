@@ -8,6 +8,24 @@
 4. Asosiy rasm kartada chiqadi; qo'shimcha rasmlar lightbox'da tartib bilan ko'rsatiladi. Buyum videosi bo'lsa, `youtube` maydoniga video ID yoki havolasini yozing.
 5. Usta tanlovi bo'lsa `featured: true` qiling. Sayt shu ishni galereya boshiga chiqarib, belgi qo'yadi.
 
+## Galereyada ma'lumotlarni ko'rsatish
+
+`data/items.json` boshidagi `display` obyektida flaglarni boshqaring. Hozir hammasi `false`, shuning uchun kartada faqat rasm va qo'ng'iroq, Telegram, Instagram tugmalari ko'rinadi. Buyum nomlari va tafsilotlarini tasdiqlagach tegishli flagni `true` qiling:
+
+```json
+"display": {
+  "title": false,
+  "size": false,
+  "wood": false,
+  "year": false,
+  "price": false,
+  "badges": false,
+  "imageCount": false
+}
+```
+
+Flaglar butun galereyaga ta'sir qiladi; JSON'da yo'q flaglar yashirin (`false`) qoladi. Instagram tugmasi profilni ochadi, tayyor DM matnini Instagram avtomatik to'ldirmaydi.
+
 ```json
 {
   "id": "darvoza-001",
@@ -43,5 +61,11 @@ Telefon, Telegram/Instagram foydalanuvchi nomlari, manzil, koordinatalar, ish va
 Faylni `file://` orqali emas, lokal HTTP server orqali oching; service worker HTTPS yoki localhost'da ishlaydi. Masalan, Python o'rnatilgan bo'lsa loyiha papkasida `python -m http.server 8000` buyrug'ini ishga tushiring va `http://localhost:8000/` manziliga kiring.
 
 GitHub Pages uchun repository sozlamalarida `Settings > Pages` orqali kerakli branch va papkani tanlang. `manifest.webmanifest`, `sw.js`, `robots.txt` va `sitemap.xml` yo'llarini repository subpath ostida tekshiring. Service worker kesh versiyasini `sw.js` ichidagi `CACHE_VERSION` orqali oshiring; foydalanuvchiga yangilash tugmasi ko'rsatiladi.
+
+## SEO
+
+`index.html` dagi `<title>`, description, canonical, Open Graph va LocalBusiness JSON-LD statik HTML'da to'g'ri bo'lsin. `assets/js/config.js` dagi `siteUrl`, HTML canonical/OG/JSON-LD, `sitemap.xml` dagi `<loc>` va `robots.txt` dagi sitemap manzili aynan bir domen va repository path'ni ishlatsin. OG rasm absolute HTTPS URL bo'lsin. GitHub Pages'da deploy tugagach sahifani, sitemap va robots URL'larini ochib tekshiring; Google Search Console/Yandex Webmaster'ga sitemap yuborish va Business Profile'ni to'ldirish alohida amalga oshiriladi.
+
+Keyingi AI sessiyasi uchun qisqa arxitektura va tekshiruv eslatmalari `PROJECT_CONTEXT.md`, doimiy loyiha qoidalari `.github/copilot-instructions.md` da.
 
 Tarjima kalitlari `i18n/uz.json`, `uz-cyrl.json`, `ru.json`, `en.json`, `tr.json` fayllarida. Kirill va xorijiy tillardagi qoralamalarni chop etishdan avval tekshiring. Shriftlar loyiha ichida tayyor bo'lmagani uchun hozircha tizim fallback shriftlari ishlaydi; Noto shrift fayllari qo'shilsa, ularni `assets/fonts/` ichiga joylang va `assets/css/xiva.css` da `@font-face` bilan ulang.

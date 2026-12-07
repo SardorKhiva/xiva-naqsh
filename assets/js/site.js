@@ -11,7 +11,17 @@
     const lightboxVideo = document.getElementById('lightbox-video');
     const lightboxStage = document.getElementById('lightbox-stage');
     const config = window.CONFIG || {};
+    const defaultDisplayOptions = {
+        title: false,
+        size: false,
+        wood: false,
+        year: false,
+        price: false,
+        badges: false,
+        imageCount: false
+    };
     let items = null;
+    let displayOptions = Object.assign({}, defaultDisplayOptions);
     let translations = {};
     let currentLanguage = 'uz';
     let activeItem = null;
@@ -114,7 +124,15 @@
             const business = JSON.parse(schema.textContent);
             business.url = siteUrl;
             business.telephone = config.phone || '';
-            business.address.addressLocality = config.address || 'Xiva';
+            business.address.streetAddress = config.address || business.address.streetAddress;
+            business.address.addressLocality = 'Xiva';
+            if (Number.isFinite(Number(config.lat)) && Number.isFinite(Number(config.lng))) {
+                business.geo = {
+                    '@type': 'GeoCoordinates',
+                    latitude: Number(config.lat),
+                    longitude: Number(config.lng)
+                };
+            }
             schema.textContent = JSON.stringify(business);
         }
     }
@@ -135,6 +153,10 @@
         return 'tel:' + String(config.phone || '').replace(/[^+\d]/g, '');
     }
 
+    function instagramUrl() {
+        return 'https://www.instagram.com/' + encodeURIComponent(String(config.instagram || '').replace(/^@/, '')) + '/';
+    }
+
     function makeCard(item, index) {
         const imageId = item.images && item.images[0];
         if (!imageId) return null;
@@ -146,29 +168,30 @@
         imageButton.className = 'card-image-button';
         imageButton.dataset.action = 'open-item';
         imageButton.dataset.itemId = item.id;
-        imageButton.setAttribute('aria-label', itemTitle(item));
+        const imageLabel = displayOptions.title ? itemTitle(item) : (translations.gallery_image_alt || itemTitle(item));
+        imageButton.setAttribute('aria-label', imageLabel);
         const image = document.createElement('img');
         image.src = 'images/thumbs/' + encodeURIComponent(imageId) + '.jpg';
         image.srcset = 'images/thumbs/' + encodeURIComponent(imageId) + '.jpg 600w, images/fulls/' + encodeURIComponent(imageId) + '.jpg 1600w';
         image.sizes = '(min-width: 1024px) 22vw, (min-width: 640px) 31vw, 48vw';
-        image.alt = itemTitle(item);
+        image.alt = imageLabel;
         image.loading = index < 4 ? 'eager' : 'lazy';
         image.decoding = 'async';
         imageButton.appendChild(image);
         const totalSlides = item.images.length + (item.youtube ? 1 : 0);
-        if (totalSlides > 1) {
+        if (displayOptions.imageCount && totalSlides > 1) {
             const count = document.createElement('span');
             count.className = 'image-count';
             count.textContent = '1/' + totalSlides;
             imageButton.appendChild(count);
         }
-        if (item.featured) {
+        if (displayOptions.badges && item.featured) {
             const featured = document.createElement('span');
             featured.className = 'featured-badge';
             featured.textContent = t('featured');
             imageButton.appendChild(featured);
         }
-        if (item.draft) {
+        if (displayOptions.badges && item.draft) {
             const draft = document.createElement('span');
             draft.className = 'draft-badge';
             draft.textContent = t('draft');
@@ -178,26 +201,35 @@
 
         const content = document.createElement('div');
         content.className = 'card-content';
-        const title = document.createElement('h2');
-        title.className = 'card-title';
-        title.textContent = itemTitle(item);
-        content.appendChild(title);
+        if (displayOptions.title) {
+            const title = document.createElement('h2');
+            title.className = 'card-title';
+            title.textContent = itemTitle(item);
+            content.appendChild(title);
+        }
         const metadata = document.createElement('div');
         metadata.className = 'card-meta';
-        [[t('size'), safeText(item.size, t('unknown'))], [t('wood'), woodName(item.wood)], [t('year'), safeText(item.year, t('unknown'))]].forEach(function (pair) {
+        const metadataRows = [];
+        if (displayOptions.size) metadataRows.push([t('size'), safeText(item.size, t('unknown'))]);
+        if (displayOptions.wood) metadataRows.push([t('wood'), woodName(item.wood)]);
+        if (displayOptions.year) metadataRows.push([t('year'), safeText(item.year, t('unknown'))]);
+        metadataRows.forEach(function (pair) {
             const row = document.createElement('span');
             row.textContent = pair[0] + ': ' + pair[1];
             metadata.appendChild(row);
         });
-        content.appendChild(metadata);
-        const price = document.createElement('p');
-        price.className = 'card-price';
-        price.textContent = t('price');
-        content.appendChild(price);
+        if (metadataRows.length) content.appendChild(metadata);
+        if (displayOptions.price) {
+            const price = document.createElement('p');
+            price.className = 'card-price';
+            price.textContent = t('price');
+            content.appendChild(price);
+        }
         const actions = document.createElement('div');
         actions.className = 'card-actions';
         actions.appendChild(makeAction(phoneUrl(), 'fa-solid fa-phone', t('call'), 'call-button'));
         actions.appendChild(makeAction(telegramUrl(item), 'fa-brands fa-telegram', t('telegram'), 'telegram-button'));
+        actions.appendChild(makeAction(instagramUrl(), 'fa-brands fa-instagram', t('instagram'), 'instagram-button'));
         content.appendChild(actions);
         article.appendChild(content);
         return article;
@@ -282,10 +314,19 @@
             lightboxImage.alt = itemTitle(activeItem) + ' - ' + (activeSlide + 1);
         }
         document.getElementById('lightbox-count').textContent = (activeSlide + 1) + ' / ' + total;
-        document.getElementById('lightbox-title').textContent = itemTitle(activeItem);
-        document.getElementById('lightbox-meta').textContent = t('size') + ': ' + safeText(activeItem.size, t('unknown')) + ' · ' + t('wood') + ': ' + woodName(activeItem.wood) + ' · ' + t('year') + ': ' + safeText(activeItem.year, t('unknown'));
+        const title = document.getElementById('lightbox-title');
+        title.hidden = !displayOptions.title;
+        title.textContent = itemTitle(activeItem);
+        const metadata = [];
+        if (displayOptions.size) metadata.push(t('size') + ': ' + safeText(activeItem.size, t('unknown')));
+        if (displayOptions.wood) metadata.push(t('wood') + ': ' + woodName(activeItem.wood));
+        if (displayOptions.year) metadata.push(t('year') + ': ' + safeText(activeItem.year, t('unknown')));
+        const meta = document.getElementById('lightbox-meta');
+        meta.hidden = !metadata.length && !displayOptions.price;
+        meta.textContent = metadata.concat(displayOptions.price ? [t('price')] : []).join(' · ');
         document.getElementById('lightbox-call').href = phoneUrl();
         document.getElementById('lightbox-telegram').href = telegramUrl(activeItem);
+        document.getElementById('lightbox-instagram').href = instagramUrl();
         resetZoom();
     }
 
@@ -336,7 +377,7 @@
         document.getElementById('phone-text').textContent = config.phoneText || config.phone || '';
         document.getElementById('contact-address').textContent = config.address || '';
         const telegram = 'https://t.me/' + encodeURIComponent(String(config.telegram || '').replace(/^@/, ''));
-        const instagram = 'https://www.instagram.com/' + encodeURIComponent(String(config.instagram || '').replace(/^@/, '')) + '/';
+        const instagram = instagramUrl();
         document.getElementById('telegram-link').href = telegram;
         document.getElementById('instagram-link').href = instagram;
         const hours = document.getElementById('workhours');
@@ -414,6 +455,17 @@
         document.getElementById('theme-toggle').addEventListener('click', function () {
             setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark', true);
         });
+        const scrollToTop = document.getElementById('scroll-to-top');
+        const updateScrollButton = function () { scrollToTop.hidden = window.scrollY < 480; };
+        window.addEventListener('scroll', updateScrollButton, { passive: true });
+        scrollToTop.addEventListener('click', function () {
+            try {
+                window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+            } catch (error) {
+                window.scrollTo(0, 0);
+            }
+        });
+        updateScrollButton();
         document.addEventListener('click', function (event) {
             const action = event.target.closest('[data-action]');
             if (!action) return;
@@ -551,6 +603,7 @@
             if (!response.ok) throw new Error('Buyumlar fayli topilmadi');
             const data = await response.json();
             items = Array.isArray(data) ? data : data.items;
+            displayOptions = Object.assign({}, defaultDisplayOptions, Array.isArray(data) ? {} : data.display || {});
             if (!Array.isArray(items)) throw new Error('Buyumlar roʻyxati notoʻgʻri');
             renderGallery();
             openHashItem();

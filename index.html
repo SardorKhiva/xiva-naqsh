@@ -6,21 +6,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#1f8a9e" />
     <meta name="description"
-        content="Xiva naqshlari - Sapayevlar sulolasining Xorazm uslubidagi yog'och o'ymakorligi ishlari." />
+        content="Xivada Xorazm uslubidagi yog'och o'ymakorligi: darvoza, ustun, eshik va minbarlar. Sapayevlar ustaxonasi bilan telefon yoki Telegram orqali bog'laning." />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Xiva naqshlari | Sapayevlar ustaxonasi" />
-    <meta property="og:description" content="Xorazm uslubidagi yog'och o'ymakorligi ishlari galereyasi." />
-    <meta id="og-image" property="og:image" content="images/fulls/0001.jpg" />
+    <meta property="og:title" content="Xiva naqshlari — Xorazm yog'och o'ymakorligi" />
+    <meta property="og:description" content="Darvoza, ustun, eshik va minbarlar uchun Xorazm naqshlari. Sapayevlar ustaxonasi." />
+    <meta property="og:locale" content="uz_UZ" />
+    <meta id="og-image" property="og:image" content="https://sardorkhiva.github.io/xiva-naqsh/images/fulls/0001.jpg" />
     <meta id="og-url" property="og:url" content="https://sardorkhiva.github.io/xiva-naqsh/" />
     <meta name="twitter:card" content="summary_large_image" />
-    <title>Xiva naqshlari | Sapayevlar ustaxonasi</title>
+    <title>Xiva naqshlari — Xorazm yog'och o'ymakorligi | Sapayevlar</title>
     <link id="canonical-url" rel="canonical" href="https://sardorkhiva.github.io/xiva-naqsh/" />
     <link rel="manifest" href="manifest.webmanifest" />
     <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="assets/css/fontawesome-all.min.css" />
     <link rel="stylesheet" href="assets/css/xiva.css" />
     <script type="application/ld+json"
-        id="business-schema">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Xiva naqshlari","description":"Xorazm uslubidagi yog'och o'ymakorligi ustaxonasi","telephone":"+998912752880","address":{"@type":"PostalAddress","addressLocality":"Xiva","addressCountry":"UZ"},"url":"https://sardorkhiva.github.io/xiva-naqshlari/"}</script>
+        id="business-schema">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Xiva naqshlari","description":"Sapayevlar sulolasining Xorazm uslubidagi yog'och o'ymakorligi ustaxonasi","telephone":"+998912752880","address":{"@type":"PostalAddress","streetAddress":"Buyuk yoʼl 3, 220900","addressLocality":"Xiva","addressRegion":"Xorazm","postalCode":"220900","addressCountry":"UZ"},"geo":{"@type":"GeoCoordinates","latitude":41.399243000549674,"longitude":60.37293404353609},"sameAs":["https://www.instagram.com/khiva.naqshlari/"],"url":"https://sardorkhiva.github.io/xiva-naqsh/"}</script>
     <script src="assets/js/config.js" defer></script>
     <script src="assets/js/site.js" defer></script>
 </head>
@@ -55,6 +57,7 @@
 
         <!-- Main -->
         <main id="main" class="page-main">
+            <h1 class="visually-hidden">Xiva naqshlari — Xorazm yog'och o'ymakorligi galereyasi</h1>
             <div id="gallery" class="gallery-grid" aria-live="polite" aria-busy="true">
                 <p class="loading-message" data-i18n="loading">Galereya yuklanmoqda...</p>
             </div>
@@ -188,7 +191,11 @@
                             href="tel:+998912752880"><i class="fa-solid fa-phone" aria-hidden="true"></i><span
                                 data-i18n="call">Qo'ng'iroq</span></a><a class="action-button telegram-button"
                             id="lightbox-telegram" href="https://t.me/khiva_naqshlari"><i class="fa-brands fa-telegram"
-                                aria-hidden="true"></i><span data-i18n="telegram">Telegram</span></a></div>
+                                aria-hidden="true"></i><span data-i18n="telegram">Telegram</span></a><a
+                            class="action-button instagram-button" id="lightbox-instagram"
+                            href="https://www.instagram.com/khiva.naqshlari/" target="_blank"
+                            rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i><span
+                                data-i18n="instagram">Instagram</span></a></div>
                 </div>
                 <div class="lightbox-zoom-controls">
                     <button class="icon-button" type="button" data-action="zoom-out" data-i18n-aria-label="zoom_out"
@@ -211,6 +218,8 @@
                     aria-hidden="true"></i></button></div>
 
     </div>
+        <button id="scroll-to-top" class="scroll-top-button" type="button" data-i18n-aria-label="scroll_to_top"
+            aria-label="Tepaga qaytish" hidden><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
 
     <!-- Scripts -->
     <script>document.getElementById('current-year').textContent = new Date().getFullYear();</script>

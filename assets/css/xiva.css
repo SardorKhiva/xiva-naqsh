@@ -346,7 +346,7 @@ summary:focus-visible {
 .card-actions,
 .lightbox-actions {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: .45rem;
 }
 
@@ -371,6 +371,10 @@ summary:focus-visible {
 
 .telegram-button {
     background: var(--teal);
+}
+
+.instagram-button {
+    background: #9c4767;
 }
 
 .action-button:hover {
@@ -752,6 +756,27 @@ body.lightbox-open {
     cursor: pointer;
 }
 
+    .scroll-top-button {
+        position: fixed;
+        z-index: 25;
+        right: 1rem;
+        bottom: 4.8rem;
+        display: grid;
+        width: 46px;
+        height: 46px;
+        place-items: center;
+        border: 2px solid var(--paper);
+        border-radius: 50%;
+        background: var(--wood);
+        color: #fff;
+        box-shadow: var(--shadow);
+        cursor: pointer;
+    }
+
+    .scroll-top-button[hidden] {
+        display: none;
+    }
+
 .update-banner,
 .install-banner {
     position: fixed;
@@ -943,9 +968,14 @@ body.lightbox-open {
     .install-banner {
         bottom: 4.8rem;
     }
+
+            .scroll-top-button {
+                right: .7rem;
+                bottom: 4.5rem;
+            }
 }
 
-@media (max-width: 1023px) {     /* 767px dan kichik ekranlarda 1 ustunli galereya ko'rsatiladi */
+@media (max-width: 1023px) {     /* Telefon va planshetlarda galereya bitta ustun bo'ladi. */
     .gallery-grid {
         grid-template-columns: minmax(0, 1fr);
     }
