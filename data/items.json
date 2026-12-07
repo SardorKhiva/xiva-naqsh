@@ -146,8 +146,8 @@
         },
         {
             "id": "ish-0009",
-            "featured": false,
-            "draft": true,
+            "featured": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0009",
                 "uz-cyrl": "Иш 0009",
