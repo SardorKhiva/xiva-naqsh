@@ -3,7 +3,7 @@
         {
             "id": "ish-0001",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0001",
                 "uz-cyrl": "Иш 0001",
@@ -21,7 +21,7 @@
         {
             "id": "ish-0002",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0002",
                 "uz-cyrl": "Иш 0002",
@@ -39,7 +39,7 @@
         {
             "id": "ish-0003",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0003",
                 "uz-cyrl": "Иш 0003",
@@ -57,7 +57,7 @@
         {
             "id": "ish-0004",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0004",
                 "uz-cyrl": "Иш 0004",
@@ -75,7 +75,7 @@
         {
             "id": "ish-0005",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0005",
                 "uz-cyrl": "Иш 0005",
@@ -93,7 +93,7 @@
         {
             "id": "ish-0006",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0006",
                 "uz-cyrl": "Иш 0006",
@@ -111,7 +111,7 @@
         {
             "id": "ish-0007",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0007",
                 "uz-cyrl": "Иш 0007",
@@ -129,7 +129,7 @@
         {
             "id": "ish-0008",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0008",
                 "uz-cyrl": "Иш 0008",
@@ -146,7 +146,7 @@
         },
         {
             "id": "ish-0009",
-            "featured": true,
+            "featured": false,
             "draft": false,
             "title": {
                 "uz": "Ish 0009",
@@ -164,8 +164,8 @@
         },
         {
             "id": "ish-0010",
-            "featured": false,
-            "draft": true,
+            "featured": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0010",
                 "uz-cyrl": "Иш 0010",
@@ -183,7 +183,7 @@
         {
             "id": "ish-0011",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0011",
                 "uz-cyrl": "Иш 0011",
@@ -201,7 +201,7 @@
         {
             "id": "ish-0012",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0012",
                 "uz-cyrl": "Иш 0012",
@@ -219,7 +219,7 @@
         {
             "id": "ish-0013",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0013",
                 "uz-cyrl": "Иш 0013",
@@ -237,7 +237,7 @@
         {
             "id": "ish-0014",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0014",
                 "uz-cyrl": "Иш 0014",
@@ -255,7 +255,7 @@
         {
             "id": "ish-0015",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0015",
                 "uz-cyrl": "Иш 0015",
@@ -273,7 +273,7 @@
         {
             "id": "ish-0016",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0016",
                 "uz-cyrl": "Иш 0016",
@@ -291,7 +291,7 @@
         {
             "id": "ish-0017",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0017",
                 "uz-cyrl": "Иш 0017",
@@ -309,7 +309,7 @@
         {
             "id": "ish-0018",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0018",
                 "uz-cyrl": "Иш 0018",
@@ -327,7 +327,7 @@
         {
             "id": "ish-0019",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0019",
                 "uz-cyrl": "Иш 0019",
@@ -345,7 +345,7 @@
         {
             "id": "ish-0020",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0020",
                 "uz-cyrl": "Иш 0020",
@@ -363,7 +363,7 @@
         {
             "id": "ish-0021",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0021",
                 "uz-cyrl": "Иш 0021",
@@ -381,7 +381,7 @@
         {
             "id": "ish-0022",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0022",
                 "uz-cyrl": "Иш 0022",
@@ -399,7 +399,7 @@
         {
             "id": "ish-0023",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0023",
                 "uz-cyrl": "Иш 0023",
@@ -417,7 +417,7 @@
         {
             "id": "ish-0024",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0024",
                 "uz-cyrl": "Иш 0024",
@@ -435,7 +435,7 @@
         {
             "id": "ish-0025",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0025",
                 "uz-cyrl": "Иш 0025",
@@ -453,7 +453,7 @@
         {
             "id": "ish-0026",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0026",
                 "uz-cyrl": "Иш 0026",
@@ -471,7 +471,7 @@
         {
             "id": "ish-0027",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0027",
                 "uz-cyrl": "Иш 0027",
@@ -489,7 +489,7 @@
         {
             "id": "ish-0028",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0028",
                 "uz-cyrl": "Иш 0028",
@@ -507,7 +507,7 @@
         {
             "id": "ish-0029",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0029",
                 "uz-cyrl": "Иш 0029",
@@ -525,7 +525,7 @@
         {
             "id": "ish-0030",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0030",
                 "uz-cyrl": "Иш 0030",
@@ -543,7 +543,7 @@
         {
             "id": "ish-0031",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0031",
                 "uz-cyrl": "Иш 0031",
@@ -561,7 +561,7 @@
         {
             "id": "ish-0032",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0032",
                 "uz-cyrl": "Иш 0032",
@@ -579,7 +579,7 @@
         {
             "id": "ish-0033",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0033",
                 "uz-cyrl": "Иш 0033",
@@ -597,7 +597,7 @@
         {
             "id": "ish-0034",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0034",
                 "uz-cyrl": "Иш 0034",
@@ -615,7 +615,7 @@
         {
             "id": "ish-0035",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0035",
                 "uz-cyrl": "Иш 0035",
@@ -633,7 +633,7 @@
         {
             "id": "ish-0036",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0036",
                 "uz-cyrl": "Иш 0036",
@@ -651,7 +651,7 @@
         {
             "id": "ish-0037",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0037",
                 "uz-cyrl": "Иш 0037",
@@ -669,7 +669,7 @@
         {
             "id": "ish-0038",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0038",
                 "uz-cyrl": "Иш 0038",
@@ -687,7 +687,7 @@
         {
             "id": "ish-0039",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0039",
                 "uz-cyrl": "Иш 0039",
@@ -705,7 +705,7 @@
         {
             "id": "ish-0040",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0040",
                 "uz-cyrl": "Иш 0040",
@@ -723,7 +723,7 @@
         {
             "id": "ish-0041",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0041",
                 "uz-cyrl": "Иш 0041",
@@ -741,7 +741,7 @@
         {
             "id": "ish-0042",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0042",
                 "uz-cyrl": "Иш 0042",
@@ -759,7 +759,7 @@
         {
             "id": "ish-0043",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0043",
                 "uz-cyrl": "Иш 0043",
@@ -777,7 +777,7 @@
         {
             "id": "ish-0044",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0044",
                 "uz-cyrl": "Иш 0044",
@@ -795,7 +795,7 @@
         {
             "id": "ish-0045",
             "featured": false,
-            "draft": true,
+            "draft": false,
             "title": {
                 "uz": "Ish 0045",
                 "uz-cyrl": "Иш 0045",
