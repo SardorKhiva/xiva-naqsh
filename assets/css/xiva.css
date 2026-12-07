@@ -945,7 +945,7 @@ body.lightbox-open {
     }
 }
 
-@media (max-width: 767px) {
+@media (max-width: 1023px) {     /* 767px dan kichik ekranlarda 1 ustunli galereya ko'rsatiladi */
     .gallery-grid {
         grid-template-columns: minmax(0, 1fr);
     }
