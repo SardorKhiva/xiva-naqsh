@@ -138,13 +138,7 @@
     }
 
     function telegramUrl(item) {
-        const message = t('tg_message', {
-            title: itemTitle(item),
-            size: safeText(item.size, t('unknown')),
-            wood: woodName(item.wood),
-            year: safeText(item.year, t('unknown')),
-            url: itemUrl(item)
-        });
+        const message = t('tg_message', { url: itemUrl(item) });
         const username = String(config.telegram || '').replace(/^@/, '');
         return 'https://t.me/' + encodeURIComponent(username) + '?text=' + encodeURIComponent(message);
     }
